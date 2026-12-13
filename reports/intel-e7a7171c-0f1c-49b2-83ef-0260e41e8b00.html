@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Battery Brand Global Weekly Report | GP Batteries</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #4f46e5; --bg: #0f172a; --surface: #ffffff; --text-main: #1e293b; --text-muted: #64748b; }
+        * { box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg); margin: 0; color: var(--text-main); line-height: 1.6; }
+        
+        .container { display: flex; flex-direction: column; min-height: 100vh; }
+
+        /* SIDEBAR (Top on Mobile, Left on Desktop) */
+        .sidebar { 
+            background: #0f172a; 
+            color: white; 
+            padding: 25px 20px 45px 20px; /* Extra bottom padding to compensate for content-area pull-up */
+            flex: 0 0 auto; 
+            display: flex; 
+            flex-direction: column; 
+            gap: 15px; 
+        }
+
+        .logo { font-family: 'Plus Jakarta Sans'; font-weight: 800; font-size: 16px; color: #818cf8; text-transform: uppercase; }
+        
+        /* Metadata Layout */
+        .metadata-grid { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; /* Side-by-side on mobile to save height */
+            gap: 15px; 
+        }
+
+        .meta-item .label { 
+            font-size: 11px; /* Increased */
+            text-transform: uppercase; 
+            color: #94a3b8; 
+            display: block; 
+            margin-bottom: 2px; 
+            letter-spacing: 0.05em;
+        }
+
+        .meta-item .value { 
+            font-size: 15px; /* Increased to match main content feel */
+            font-weight: 600; 
+            color: #f1f5f9; 
+        }
+
+        /* CONTENT AREA */
+        .content-area { 
+            background: var(--surface); 
+            flex: 1; 
+            padding: 35px 20px; 
+            border-radius: 30px 30px 0 0; 
+            margin-top: -25px; /* Pull up to overlap sidebar background */
+            box-shadow: 0 -10px 30px rgba(0,0,0,0.2);
+        }
+
+        h1 { font-family: 'Plus Jakarta Sans'; font-size: 28px; font-weight: 800; color: #0f172a; margin: 0 0 25px 0; line-height: 1.2; }
+
+        /* Desktop Adjustments */
+        @media (min-width: 1024px) { 
+            .container { flex-direction: row; } 
+            .sidebar { flex: 0 0 350px; padding: 40px; gap: 30px; height: 100vh; position: sticky; top: 0; }
+            .metadata-grid { grid-template-columns: 1fr; gap: 25px; }
+            .meta-item .value { font-size: 18px; }
+            .content-area { border-radius: 40px 0 0 40px; margin-top: 0; padding: 60px; margin-left: -20px; }
+        }
+
+        .ai-content h2 { font-size: 12px; text-transform: uppercase; color: var(--primary); background: #f5f3ff; padding: 6px 12px; border-radius: 6px; margin-top: 30px; display: inline-block; font-weight: 700; }
+        .ai-content li { background: #f8fafc; border: 1px solid #f1f5f9; padding: 20px; border-radius: 16px; margin-bottom: 15px; list-style: none; font-size: 16px; }
+        .ai-content a { display: block; text-align: center; padding: 14px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; color: var(--primary); text-decoration: none; font-weight: 700; margin-top: 12px; font-size: 14px; }
+        footer { margin-top: 50px; text-align: center; font-size: 12px; color: #94a3b8; border-top: 1px solid #f1f5f9; padding-top: 25px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="sidebar">
+            <div class="logo">GP Intelligence</div>
+            <div class="metadata-grid">
+                <div class="meta-item"><span class="label">Organization</span><div class="value">GP Batteries</div></div>
+                <div class="meta-item"><span class="label">Analysis Period</span><div class="value">Dec 6 - Dec 12, 2026</div></div>
+            </div>
+        </header>
+        <main class="content-area">
+            <h1>Battery Brand Global Weekly Report</h1>
+            <div class="ai-content"><h2 id="executivesummary">Executive Summary</h2>
+<p><strong>Energizer Holdings</strong> has filed regulatory documentation seeking to expand its equity incentive pool to manage compensation-related cash requirements and support workforce retention. <strong>Panasonic</strong> is actively defending its intellectual property through U.S. patent litigation against EVE Energy while pivoting manufacturing capacity toward the burgeoning AI data center energy storage market. Meanwhile, <strong>Nanfu Battery</strong>'s parent company has disclosed significant new financial guarantees to support the operating debt of its marketing subsidiary.</p>
+<h2 id="keyintelligence">Key Intelligence</h2>
+<ul>
+<li><strong>Energizer Holdings</strong> filed a definitive proxy statement with the SEC on December 11, 2026, proposing an amendment to its 2023 Omnibus Incentive Plan to increase authorized shares by 3.6 million. The board warned that failure to approve the plan would force a shift toward cash-based compensation as current award shares are near exhaustion. <a href="https://www.sec.gov/Archives/edgar/data/1632790/000163279026000127/enr-20261210.htm">Read Source</a></li>
+<li><strong>Panasonic Energy</strong> initiated a patent-infringement lawsuit and a U.S. International Trade Commission Section 337 investigation against Chinese manufacturer EVE Energy and downstream customers, including <strong>BMW</strong> and <strong>Bosch</strong>. The litigation targets six U.S. patents related to cylindrical lithium-ion battery structures, cathodes, and silicon anodes. <a href="https://www.recordchina.co.jp/en/b1000358-s25-c20-d0193.html">Read Source</a></li>
+<li><strong>Panasonic Holdings</strong> is reallocating electric-vehicle battery production capacity at its Suminoe and Kaizuka factories in Osaka to produce energy-storage systems for artificial-intelligence data centers. The group is leveraging its relationship with <strong>Nvidia</strong> to supply backup power for AI server racks using cylindrical battery cells. <a href="https://asia.nikkei.com/business/technology/artificial-intelligence/panasonic-enjoys-tailwind-from-nvidia-ties-battery-capacity">Read Source</a></li>
+<li><strong>Anhui Anfu Battery Technology</strong> disclosed a RMB 100 million joint-liability guarantee provided by <strong>Fujian Nanping Nanfu Battery</strong> for its marketing arm, <strong>Fujian Nanfu Marketing</strong>. Total group guarantees now reach RMB 1.62 billion, representing 59.17% of audited net assets, amid reports that the marketing subsidiary's debt-to-assets ratio exceeds 70%. <a href="https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=603031&id=12751075">Read Source</a></li>
+<li><strong>Panasonic Energy Corporation of North America</strong> has entered a multi-year commercial offtake agreement with Sila for silicon-carbon anode materials. The material will be supplied from a Washington-based facility to <strong>Panasonic</strong>'s U.S. battery-manufacturing sites, with a potential value exceeding $1 billion over the contract term. <a href="https://www.silicontosoftware.com/silicon-anode-batteries-sila-panasonic/">Read Source</a></li>
+</ul>
+<h2 id="actionitems">Action Items</h2>
+<ul>
+<li><strong>Monitor</strong> the U.S. International Trade Commission (ITC) proceedings regarding <strong>Panasonic</strong>’s patent infringement claims, as a Section 337 exclusionary order could restrict the importation of competing cylindrical battery products and affect supply chain dynamics in the Americas.</li>
+<li><strong>Brief</strong> the finance committee on the high debt-to-asset ratios and heavy guarantee structures observed at <strong>Nanfu Marketing</strong>, noting the potential for increased financial volatility in the primary battery marketing sector in Asia.</li>
+<li><strong>Action</strong> a review of the upcoming <strong>Energizer</strong> shareholder vote on January 29, 2027, to determine if a forced shift to cash-based compensation impacts the competitor's operational liquidity or R&amp;D investment capacity.</li>
+</ul></div>
+            <footer>CONFIDENTIAL • GP's Project Longan</footer>
+        </main>
+    </div>
+</body>
+</html>
