@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Battery Brand Global Weekly Report | GP Batteries</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #4f46e5; --bg: #0f172a; --surface: #ffffff; --text-main: #1e293b; --text-muted: #64748b; }
+        * { box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg); margin: 0; color: var(--text-main); line-height: 1.6; }
+        
+        .container { display: flex; flex-direction: column; min-height: 100vh; }
+
+        /* SIDEBAR (Top on Mobile, Left on Desktop) */
+        .sidebar { 
+            background: #0f172a; 
+            color: white; 
+            padding: 25px 20px 45px 20px; /* Extra bottom padding to compensate for content-area pull-up */
+            flex: 0 0 auto; 
+            display: flex; 
+            flex-direction: column; 
+            gap: 15px; 
+        }
+
+        .logo { font-family: 'Plus Jakarta Sans'; font-weight: 800; font-size: 16px; color: #818cf8; text-transform: uppercase; }
+        
+        /* Metadata Layout */
+        .metadata-grid { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; /* Side-by-side on mobile to save height */
+            gap: 15px; 
+        }
+
+        .meta-item .label { 
+            font-size: 11px; /* Increased */
+            text-transform: uppercase; 
+            color: #94a3b8; 
+            display: block; 
+            margin-bottom: 2px; 
+            letter-spacing: 0.05em;
+        }
+
+        .meta-item .value { 
+            font-size: 15px; /* Increased to match main content feel */
+            font-weight: 600; 
+            color: #f1f5f9; 
+        }
+
+        /* CONTENT AREA */
+        .content-area { 
+            background: var(--surface); 
+            flex: 1; 
+            padding: 35px 20px; 
+            border-radius: 30px 30px 0 0; 
+            margin-top: -25px; /* Pull up to overlap sidebar background */
+            box-shadow: 0 -10px 30px rgba(0,0,0,0.2);
+        }
+
+        h1 { font-family: 'Plus Jakarta Sans'; font-size: 28px; font-weight: 800; color: #0f172a; margin: 0 0 25px 0; line-height: 1.2; }
+
+        /* Desktop Adjustments */
+        @media (min-width: 1024px) { 
+            .container { flex-direction: row; } 
+            .sidebar { flex: 0 0 350px; padding: 40px; gap: 30px; height: 100vh; position: sticky; top: 0; }
+            .metadata-grid { grid-template-columns: 1fr; gap: 25px; }
+            .meta-item .value { font-size: 18px; }
+            .content-area { border-radius: 40px 0 0 40px; margin-top: 0; padding: 60px; margin-left: -20px; }
+        }
+
+        .ai-content h2 { font-size: 12px; text-transform: uppercase; color: var(--primary); background: #f5f3ff; padding: 6px 12px; border-radius: 6px; margin-top: 30px; display: inline-block; font-weight: 700; }
+        .ai-content li { background: #f8fafc; border: 1px solid #f1f5f9; padding: 20px; border-radius: 16px; margin-bottom: 15px; list-style: none; font-size: 16px; }
+        .ai-content a { display: block; text-align: center; padding: 14px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; color: var(--primary); text-decoration: none; font-weight: 700; margin-top: 12px; font-size: 14px; }
+        footer { margin-top: 50px; text-align: center; font-size: 12px; color: #94a3b8; border-top: 1px solid #f1f5f9; padding-top: 25px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="sidebar">
+            <div class="logo">GP Intelligence</div>
+            <div class="metadata-grid">
+                <div class="meta-item"><span class="label">Organization</span><div class="value">GP Batteries</div></div>
+                <div class="meta-item"><span class="label">Analysis Period</span><div class="value">Dec 13 - Dec 19, 2026</div></div>
+            </div>
+        </header>
+        <main class="content-area">
+            <h1>Battery Brand Global Weekly Report</h1>
+            <div class="ai-content"><h2 id="executivesummary">EXECUTIVE SUMMARY</h2>
+<p><strong>Gold Peak Technology Group</strong>, the parent of <strong>GP Batteries</strong>, reported a 9.3% increase in interim revenue for fiscal 2027, although net profits declined by over 24% due to margin pressures and reduced export rebates. <strong>Duracell</strong> has formalized its footprint in East Africa by securing an exclusive distribution agreement for Ethiopia and Djibouti to stabilize its supply chain and combat counterfeit products. <strong>Energizer</strong> is prioritizing debt reduction and margin protection, specifically exiting low-margin private-label contracts to offset inflationary pressures in raw materials like zinc and steel.</p>
+<h2 id="keyintelligence">KEY INTELLIGENCE</h2>
+<ul>
+<li><strong>Gold Peak Technology Group</strong> (GP) reported H1 FY2027 revenue of HK$3.885 billion, a 9.3% year-over-year increase, though profit attributable to shareholders dropped 24.2% to HK$27.5 million. While the primary battery business grew by 12.1% due to strong alkaline and coin-cell demand, the rechargeable segment saw a 14.7% revenue decline, and margins were squeezed by reduced Chinese VAT export rebates. <a href="https://www.163.com/dy/article/LE4HEN4405568W0A.html">Read Source</a></li>
+<li><strong>Duracell</strong> established an official commercial presence in Ethiopia and Djibouti through an exclusive partnership with <strong>Haya Zetegn Business Group PLC</strong>. The agreement aims to replace informal imports with a formal supply chain for household and medical devices while initiating legal action against unauthorized sellers and counterfeiters. <a href="https://capitalethiopia.com/2026/12/16/us-battery-maker-duracell-establishes-official-presence-in-addis-ababa/">Read Source</a></li>
+<li><strong>Energizer</strong> management confirmed the completion of &quot;Project Momentum,&quot; a four-year efficiency program that delivered $230 million in cumulative savings. The company is actively exiting lower-margin private-label contracts, particularly in its Auto Care refrigerant segment, to protect its bottom line against zinc and steel price inflation. <a href="https://www.fool.com/earnings/takeaways/2026/12/17/energizer-stock-3-takeaways-investors-should-know/">Read Source</a></li>
+<li><strong>Energizer</strong> generated approximately $229 million in free cash flow for fiscal 2026, enabling $168 million in debt reduction. The company forecasts fiscal 2027 free cash flow to reach $300 million, with a continued strategic focus on deleveraging the balance sheet and maintaining capital expenditures at roughly 2% of revenue. <a href="https://www.fool.com/earnings/takeaways/2026/12/17/energizer-stock-3-takeaways-investors-should-know/">Read Source</a></li>
+</ul>
+<h2 id="actionitems">ACTION ITEMS</h2>
+<ul>
+<li><strong>Address Margin Compression:</strong> Evaluate the impact of reduced Chinese VAT export rebates on the <strong>GP</strong> battery division and identify operational offsets to recover the 24.2% dip in attributable profit.</li>
+<li><strong>Monitor East African Expansion:</strong> Track <strong>Duracell’s</strong> formalization of the Ethiopian market; success in converting informal trade to authorized distribution may signal a broader competitive shift in African regional retail.</li>
+<li><strong>Audit Private-Label Exposure:</strong> Review current private-label contracts for profitability against current zinc and steel inflation benchmarks, following <strong>Energizer’s</strong> lead in exiting high-volume, low-margin agreements to preserve EBITDA.</li>
+</ul></div>
+            <footer>CONFIDENTIAL • GP's Project Longan</footer>
+        </main>
+    </div>
+</body>
+</html>
